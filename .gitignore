@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+*.cache
+
+.vscode/
+.idea/
+.venv/
+venv/
+
+runs/detect/predict*/
+
+PrácticaYOLO-7RO/yolo26l.pt
+PrácticaYOLO-7RO/yolo26x.pt
